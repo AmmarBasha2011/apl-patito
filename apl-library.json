@@ -1,20 +1,20 @@
 {
-  "name": "patito",
-  "package": "patito",
-  "version": "1.0.0",
-  "title": "مكتبة patito — مكتبة patito للغة APL للغة APL",
-  "description": "مكتبة patito للغة APL. كلمات عربية للغة APL تلف حزمة patito.",
-  "entry": "patito_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "patito"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "patito"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-patito"
+ "name": "patito",
+ "package": "patito",
+ "version": "1.0.0",
+ "title": "مكتبة patito للغة APL",
+ "description": "مكتبة patito للغة APL. كلمات عربية للغة APL تلف حزمة patito.",
+ "entry": "patito_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "patito"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "patito"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-patito"
 }

@@ -3,7 +3,7 @@
  "package": "patito",
  "version": "1.0.0",
  "title": "مكتبة patito للغة APL",
- "description": "مكتبة patito للغة APL. كلمات عربية للغة APL تلف حزمة patito.",
+ "description": "نمذجة الجداول بالتحقق من الأنواع بأسماء عربية: النماذج والمدقّقات والتحويل.",
  "entry": "patito_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
